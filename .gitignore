@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 运行时数据库（落库数据不入库，首次运行自动生成）
+*.db
+*.db-wal
+*.db-shm
+
+# 沙箱/编辑器目录
+.cloudstudio
+.codebuddy/
+
+# 日志
+*.log
